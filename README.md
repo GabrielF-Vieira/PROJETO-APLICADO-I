@@ -16,6 +16,9 @@ Como a expansão do indicador de operações de crédito selecionado se relacion
 Itaú Unibanco — Relações com Investidores, Planilha de Séries Históricas do 2º trimestre de 2026:  
 https://www.itau.com.br/relacoes-com-investidores/resultados-e-relatorios/central-de-resultados/
 
+## Video de apresentação do projeto
+https://youtu.be/SJhiU2-7rSw?si=asTd_aArsUvBR5nV
+
 ## Estrutura
 - `dados/`: planilha original e tabelas exportadas.
 - `notebooks/`: análise exploratória em Jupyter Notebook.
