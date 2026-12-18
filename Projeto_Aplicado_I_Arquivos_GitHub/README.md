@@ -17,7 +17,7 @@ Itaú Unibanco — Relações com Investidores, Planilha de Séries Históricas 
 https://www.itau.com.br/relacoes-com-investidores/resultados-e-relatorios/central-de-resultados/
 
 ## Video de apresentação do projeto
-https://youtu.be/SJhiU2-7rSw?si=asTd_aArsUvBR5nV
+https://youtu.be/B2htWytrlNk?si=NqN4ISkArBV19AH2
 
 ## Estrutura
 - `dados/`: planilha original e tabelas exportadas.
